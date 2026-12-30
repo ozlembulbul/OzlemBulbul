@@ -34,6 +34,11 @@ At the University of Graz, I work with Tobias Eisenberg on the molecular aspects
 | Statistical Genetics | Population genetics, kinship and forensic statistics |
 | Computational Biology | Epigenetic clocks, biomarker evaluation and reproducible data analysis |
 
+## Featured research project
+
+**[Nanopore forensic DNA phenotyping](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Nanopore-Forensic-DNA-Phenotyping)**  
+How does amplicon ligation affect genotype agreement with capillary electrophoresis? Explore the HIrisPlex-S study design, results, original sequencing data and Python quality analysis notebook.
+
 ## Selected publications
 
 ### Epigenetics and age prediction
