@@ -42,6 +42,9 @@ How does amplicon ligation affect genotype agreement with capillary electrophore
 **[MPS panel for ancestry inference and pigmentation prediction](https://github.com/ozlembulbul/OzlemBulbul/tree/main/MPS-Ancestry-Phenotype-SNP-Panel)**  
 We combined ancestry and pigmentation markers in a 156-SNP panel. The study examines regional ancestry inference, marker performance and the challenges of interpreting mixed DNA.
 
+**[Sequence-based STR genotyping in kinship analysis](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Sequence-Based-STR-Kinship)**  
+How much does sequence information change the weight of evidence for kinship? Explore 137 pairwise comparisons and check two published summary results with a short R example.
+
 ## Selected publications
 
 ### Epigenetics and age prediction
