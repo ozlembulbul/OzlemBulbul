@@ -46,13 +46,10 @@ We combined ancestry and pigmentation markers in a 156-SNP panel. The study exam
 How much does sequence information change the weight of evidence for kinship? Explore 137 pairwise comparisons and check two published summary results with a short R example.
 
 **[Microhaplotypes and ancestry inference](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Microhaplotypes)**  
-A study of 96 population samples and a two-SNP example showing what haplotype frequencies can reveal.
-
-**[Forensic statistical genetics](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Forensic-Statistical-Genetics)**  
-An English teaching companion to *Adli Genetik İstatistiği* with a worked example of genotype frequencies and match probabilities.
+A study of 65 microhaplotype loci across 96 population samples.
 
 **[Epigenetic age prediction](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Epigenetic-Age-Prediction)**  
-Four published studies on DNA methylation and chronological age, with an R exercise on prediction error.
+Four published studies on DNA methylation, chronological age and prediction accuracy.
 
 ## Selected publications
 

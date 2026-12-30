@@ -21,21 +21,4 @@ How well does a DNA methylation model estimate chronological age when the tissue
 
 These studies used different samples and models. Their errors should be interpreted within each study. A discrepancy between predicted and chronological age does not by itself demonstrate accelerated biological aging.
 
-## Why report both bias and absolute error?
-
-This original base R exercise uses four invented observations. All ages are in years.
-
-```r
-age <- c(30, 40, 50, 60)
-predicted <- c(34, 36, 58, 52)
-error <- predicted - age
-round(c(bias = mean(error),
-        MAE = mean(abs(error)),
-        RMSE = sqrt(mean(error^2))), 2)
-```
-
-The signed errors cancel, so bias is zero. Yet the predictions miss by **6 years on average** in absolute terms, with an RMSE of **6.32 years**.
-
-This page summarizes published findings and illustrates evaluation metrics. It contains no participant records or fitted prediction models.
-
 [Research portfolio](https://github.com/ozlembulbul)
