@@ -34,10 +34,13 @@ At the University of Graz, I work with Tobias Eisenberg on the molecular aspects
 | Statistical Genetics | Population genetics, kinship and forensic statistics |
 | Computational Biology | Epigenetic clocks, biomarker evaluation and reproducible data analysis |
 
-## Featured research project
+## Featured research projects
 
 **[Nanopore forensic DNA phenotyping](https://github.com/ozlembulbul/OzlemBulbul/tree/main/Nanopore-Forensic-DNA-Phenotyping)**  
 How does amplicon ligation affect genotype agreement with capillary electrophoresis? Explore the HIrisPlex-S study design, results, original sequencing data and Python quality analysis notebook.
+
+**[MPS panel for ancestry inference and pigmentation prediction](https://github.com/ozlembulbul/OzlemBulbul/tree/main/MPS-Ancestry-Phenotype-SNP-Panel)**  
+We combined ancestry and pigmentation markers in a 156-SNP panel. The study examines regional ancestry inference, marker performance and the challenges of interpreting mixed DNA.
 
 ## Selected publications
 
